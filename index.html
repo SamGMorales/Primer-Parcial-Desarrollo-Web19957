@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UMG Play | Catalogo de Videos Educativos</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header class="encabezado">
+    <div class="encabezado-interno">
+      <a class="logo" href="index.html">
+        <span class="logo-icono">&#9654;</span>
+        UMG <span>Play</span>
+      </a>
+      <div class="encabezado-espacio"></div>
+      <div id="zonaUsuario"></div>
+    </div>
+  </header>
+
+  <section class="portada">
+    <div class="portada-caja">
+      <span class="etiqueta-curso">Universidad Mariano Galvez de Guatemala</span>
+      <h1>Catalogo de videos educativos</h1>
+      <p>
+        Busca, filtra y reproduce el contenido del curso. Para dar me gusta,
+        comentar o responder necesitas iniciar sesion con tu carne.
+      </p>
+    </div>
+  </section>
+
+  <main class="contenedor">
+
+    <div class="herramientas">
+      <div class="caja-busqueda">
+        <span class="lupa">&#128269;</span>
+        <input type="text" id="buscador" placeholder="Buscar video por titulo..." autocomplete="off">
+      </div>
+      <select id="filtroCategoria">
+        <option value="">Todas las categorias</option>
+      </select>
+    </div>
+
+    <p class="contador" id="contador"></p>
+
+    <div id="mensaje"></div>
+
+    <div class="galeria" id="galeria">
+      <p class="cargando">Cargando catalogo...</p>
+    </div>
+
+  </main>
+
+  <footer class="pie-pagina">
+    UMG Play &mdash; Proyecto del curso, Segundo Semestre 2026.<br>
+    Frontend conectado a la API REST del curso.
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/sesion.js"></script>
+  <script src="js/catalogo.js"></script>
+</body>
+</html>

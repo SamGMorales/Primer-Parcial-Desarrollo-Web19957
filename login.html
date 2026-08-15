@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acceso de estudiantes | UMG Play</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header class="encabezado">
+    <div class="encabezado-interno">
+      <a class="logo" href="index.html">
+        <span class="logo-icono">&#9654;</span>
+        UMG <span>Play</span>
+      </a>
+      <div class="encabezado-espacio"></div>
+      <a class="boton boton-borde" href="index.html">Ver catalogo</a>
+    </div>
+  </header>
+
+  <section class="pantalla-acceso">
+    <div class="tarjeta-acceso">
+
+      <div class="pestanas">
+        <button class="pestana activa" id="pestanaLogin">Iniciar sesion</button>
+        <button class="pestana" id="pestanaRegistro">Crear cuenta</button>
+      </div>
+
+      <div id="mensaje"></div>
+
+      <!-- ---------- Formulario de inicio de sesion ---------- -->
+      <form id="formLogin" autocomplete="off">
+        <div class="campo">
+          <label for="usuario">Carne o correo electronico</label>
+          <input type="text" id="usuario" placeholder="1890-22-19957">
+          <span class="ayuda">Puedes entrar con tu carne o con tu correo institucional.</span>
+          <span class="error-campo" id="errorUsuario"></span>
+        </div>
+
+        <div class="campo">
+          <label for="pin">PIN (contrasena numerica)</label>
+          <input type="password" id="pin" inputmode="numeric" placeholder="******">
+          <span class="error-campo" id="errorPin"></span>
+        </div>
+
+        <button type="submit" class="boton boton-principal boton-bloque" id="btnEntrar">Entrar</button>
+      </form>
+
+      <!-- ---------- Formulario de registro ---------- -->
+      <form id="formRegistro" class="oculto" autocomplete="off">
+        <div class="campo">
+          <label for="carne">Carne</label>
+          <input type="text" id="carne" placeholder="1890-22-19957" maxlength="13">
+          <span class="ayuda">Formato obligatorio: 0000-00-00000</span>
+          <span class="error-campo" id="errorCarne"></span>
+        </div>
+
+        <div class="campo">
+          <label for="nombre">Nombre completo</label>
+          <input type="text" id="nombre" placeholder="Nombre y apellidos">
+          <span class="error-campo" id="errorNombre"></span>
+        </div>
+
+        <div class="campo">
+          <label for="correo">Correo electronico</label>
+          <input type="text" id="correo" placeholder="usuario@miumg.edu.gt">
+          <span class="error-campo" id="errorCorreo"></span>
+        </div>
+
+        <div class="campo">
+          <label for="clave">PIN (solo numeros)</label>
+          <input type="password" id="clave" inputmode="numeric" placeholder="Minimo 4 digitos">
+          <span class="ayuda">El PIN no puede llevar letras, espacios ni simbolos.</span>
+          <span class="error-campo" id="errorClave"></span>
+        </div>
+
+        <div class="campo">
+          <label for="claveRepetida">Confirmar PIN</label>
+          <input type="password" id="claveRepetida" inputmode="numeric" placeholder="Repite tu PIN">
+          <span class="error-campo" id="errorClaveRepetida"></span>
+        </div>
+
+        <button type="submit" class="boton boton-principal boton-bloque" id="btnRegistrar">Registrarme</button>
+      </form>
+
+    </div>
+  </section>
+
+  <footer class="pie-pagina">
+    UMG Play &mdash; Proyecto del curso, Segundo Semestre 2026.
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/sesion.js"></script>
+  <script src="js/acceso.js"></script>
+</body>
+</html>
